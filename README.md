@@ -15,3 +15,8 @@ The data sources are described in the article and its appendix. Data files are e
 4. In Stata, set the working directory to the repository root and run `do "stata/dist_ict.do"`.
 
 The tables and PCA diagnostics are saved in `outputs/tables/` and the figures in `outputs/figures/`. Stata displays the Wald tests for Table 5 in the Results window.
+
+## License
+
+The replication materials are distributed under the
+[Creative Commons Attribution 4.0 International License](https://creativecommons.org/licenses/by/4.0/).
