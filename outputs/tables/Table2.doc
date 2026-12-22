@@ -1,0 +1,189 @@
+{\rtf1\ansi\deff0 {\fonttbl{\f0\fnil Garamond;}}
+{\info {\author .}{\company .}{\title .}}
+\deflang1033\plain\fs20
+{\footer\pard\qc\plain\f0\fs20\chpgn\par}
+{
+{\b\qc\line  }{\par}
+{\trowd\trgaph108\trleft-108
+\clbrdrt\brdrw10\brdrs   \cellx2000
+\fs20\pard\intbl\qc { }\cell
+\clbrdrt\brdrw10\brdrs   \cellx3250
+\fs20\pard\intbl\qc {{(1)}}\cell
+\clbrdrt\brdrw10\brdrs   \cellx4550
+\fs20\pard\intbl\qc {{(2)}}\cell
+\clbrdrt\brdrw10\brdrs   \cellx5850
+\fs20\pard\intbl\qc {{(3)}}\cell
+\clbrdrt\brdrw10\brdrs   \cellx7150
+\fs20\pard\intbl\qc {{(4)}}\cell
+\row}
+{\trowd\trgaph108\trleft-108
+\clbrdrb\brdrw25\brdrs   \cellx2000
+\fs20\pard\intbl\qc { }\cell
+\clbrdrb\brdrw25\brdrs   \cellx3250
+\fs20\pard\intbl\qc { {ICT_Goods}}\cell
+\clbrdrb\brdrw25\brdrs   \cellx4550
+\fs20\pard\intbl\qc { {ICT_Services}}\cell
+\clbrdrb\brdrw25\brdrs   \cellx5850
+\fs20\pard\intbl\qc { {ICT_Goods}}\cell
+\clbrdrb\brdrw25\brdrs   \cellx7150
+\fs20\pard\intbl\qc { {ICT_Services}}\cell
+\row}
+{\trowd\trgaph108\trleft-108
+\cellx2000
+\fs20\pard\intbl\ql { {L.infra_dist_norm}}\cell
+\cellx3250
+\fs20\pard\intbl\qc {{.454**}}\cell
+\cellx4550
+\fs20\pard\intbl\qc {{-.213}}\cell
+\cellx5850
+\fs20\pard\intbl\qc {{.316}}\cell
+\cellx7150
+\fs20\pard\intbl\qc {{-.297}}\cell
+\row}
+{\trowd\trgaph108\trleft-108
+\cellx2000
+\fs20\pard\intbl\ql { { }}\cell
+\cellx3250
+\fs20\pard\intbl\qc {{(.232)}}\cell
+\cellx4550
+\fs20\pard\intbl\qc {{(.235)}}\cell
+\cellx5850
+\fs20\pard\intbl\qc {{(.282)}}\cell
+\cellx7150
+\fs20\pard\intbl\qc {{(.253)}}\cell
+\row}
+{\trowd\trgaph108\trleft-108
+\cellx2000
+\fs20\pard\intbl\ql { {L.ready_dist}}\cell
+\cellx3250
+\fs20\pard\intbl\qc {{-1.193***}}\cell
+\cellx4550
+\fs20\pard\intbl\qc {{-.314}}\cell
+\cellx5850
+\fs20\pard\intbl\qc {{-1.59***}}\cell
+\cellx7150
+\fs20\pard\intbl\qc {{.122}}\cell
+\row}
+{\trowd\trgaph108\trleft-108
+\cellx2000
+\fs20\pard\intbl\ql { { }}\cell
+\cellx3250
+\fs20\pard\intbl\qc {{(.238)}}\cell
+\cellx4550
+\fs20\pard\intbl\qc {{(.24)}}\cell
+\cellx5850
+\fs20\pard\intbl\qc {{(.287)}}\cell
+\cellx7150
+\fs20\pard\intbl\qc {{(.279)}}\cell
+\row}
+{\trowd\trgaph108\trleft-108
+\cellx2000
+\fs20\pard\intbl\ql { {L.lgdp_i}}\cell
+\cellx3250
+\fs20\pard\intbl\qc {{}}\cell
+\cellx4550
+\fs20\pard\intbl\qc {{}}\cell
+\cellx5850
+\fs20\pard\intbl\qc {{.429***}}\cell
+\cellx7150
+\fs20\pard\intbl\qc {{1.084***}}\cell
+\row}
+{\trowd\trgaph108\trleft-108
+\cellx2000
+\fs20\pard\intbl\ql { { }}\cell
+\cellx3250
+\fs20\pard\intbl\qc {{}}\cell
+\cellx4550
+\fs20\pard\intbl\qc {{}}\cell
+\cellx5850
+\fs20\pard\intbl\qc {{(.142)}}\cell
+\cellx7150
+\fs20\pard\intbl\qc {{(.102)}}\cell
+\row}
+{\trowd\trgaph108\trleft-108
+\cellx2000
+\fs20\pard\intbl\ql { {L.lgdp_j}}\cell
+\cellx3250
+\fs20\pard\intbl\qc {{}}\cell
+\cellx4550
+\fs20\pard\intbl\qc {{}}\cell
+\cellx5850
+\fs20\pard\intbl\qc {{.672***}}\cell
+\cellx7150
+\fs20\pard\intbl\qc {{.543***}}\cell
+\row}
+{\trowd\trgaph108\trleft-108
+\cellx2000
+\fs20\pard\intbl\ql { { }}\cell
+\cellx3250
+\fs20\pard\intbl\qc {{}}\cell
+\cellx4550
+\fs20\pard\intbl\qc {{}}\cell
+\cellx5850
+\fs20\pard\intbl\qc {{(.091)}}\cell
+\cellx7150
+\fs20\pard\intbl\qc {{(.102)}}\cell
+\row}
+{\trowd\trgaph108\trleft-108
+\cellx2000
+\fs20\pard\intbl\ql { {_cons}}\cell
+\cellx3250
+\fs20\pard\intbl\qc {{16.31***}}\cell
+\cellx4550
+\fs20\pard\intbl\qc {{14.036***}}\cell
+\cellx5850
+\fs20\pard\intbl\qc {{-14.779***}}\cell
+\cellx7150
+\fs20\pard\intbl\qc {{-31.452***}}\cell
+\row}
+{\trowd\trgaph108\trleft-108
+\cellx2000
+\fs20\pard\intbl\ql { { }}\cell
+\cellx3250
+\fs20\pard\intbl\qc {{(.042)}}\cell
+\cellx4550
+\fs20\pard\intbl\qc {{(.045)}}\cell
+\cellx5850
+\fs20\pard\intbl\qc {{(5.555)}}\cell
+\cellx7150
+\fs20\pard\intbl\qc {{(4.339)}}\cell
+\row}
+{\trowd\trgaph108\trleft-108
+\cellx2000
+\fs20\pard\intbl\ql { {Observations}}\cell
+\cellx3250
+\fs20\pard\intbl\qc {{124868}}\cell
+\cellx4550
+\fs20\pard\intbl\qc {{122714}}\cell
+\cellx5850
+\fs20\pard\intbl\qc {{124541}}\cell
+\cellx7150
+\fs20\pard\intbl\qc {{122920}}\cell
+\row}
+{\trowd\trgaph108\trleft-108
+\cellx2000
+\fs20\pard\intbl\ql { {Pseudo R\super 2}}\cell
+\cellx3250
+\fs20\pard\intbl\qc {{.994}}\cell
+\cellx4550
+\fs20\pard\intbl\qc {{.989}}\cell
+\cellx5850
+\fs20\pard\intbl\qc {{.991}}\cell
+\cellx7150
+\fs20\pard\intbl\qc {{.982}}\cell
+\row}
+{\trowd\trgaph108\trleft-108
+\clbrdrt\brdrw15\brdrs\cellx7150\i {Standard errors are in parentheses}\cell
+\row}
+{\trowd\trgaph108\trleft-108
+\cellx7150
+\fs20\pard\intbl\ql \i {*** p<.01, ** p<.05, * p<.1 }\cell
+\row}
+{\trowd\trgaph108\trleft-108
+\cellx7150
+\fs20\pard\intbl\ql {}\cell
+\row}
+
+
+\writepositionforappend
+}}

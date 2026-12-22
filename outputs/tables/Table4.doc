@@ -1,0 +1,92 @@
+{\rtf1\ansi\deff0 {\fonttbl{\f0\fnil Garamond;}}
+{\info {\author .}{\company .}{\title .}}
+\deflang1033\plain\fs20
+{\footer\pard\qc\plain\f0\fs20\chpgn\par}
+{
+{\b\qc\line Table: List of Variables }{\par}
+{\trowd\trgaph108\trleft-108
+\clbrdrt\brdrw10\brdrs \clbrdrb\brdrw25\brdrs \cellx1300
+\fs20 \pard\intbl \qr { x}\cell
+\clbrdrt\brdrw10\brdrs \clbrdrb\brdrw25\brdrs \cellx2600
+\fs20 \pard\intbl \qr { slope}\cell
+\clbrdrt\brdrw10\brdrs \clbrdrb\brdrw25\brdrs \cellx3900
+\fs20 \pard\intbl \qr { pct_change}\cell
+\row}
+{\trowd\trgaph108\trleft-108
+\cellx1300
+\fs20 \pard\intbl \qr { .05}\cell
+\cellx2600
+\fs20 \pard\intbl \qr {   0.2559}\cell
+\cellx3900
+\fs20 \pard\intbl \qr {   0.4392}\cell
+\row}
+{\trowd\trgaph108\trleft-108
+\cellx1300
+\fs20 \pard\intbl \qr { .1}\cell
+\cellx2600
+\fs20 \pard\intbl \qr {   0.0438}\cell
+\cellx3900
+\fs20 \pard\intbl \qr {  -1.6689}\cell
+\row}
+{\trowd\trgaph108\trleft-108
+\cellx1300
+\fs20 \pard\intbl \qr {    0.1103}\cell
+\cellx2600
+\fs20 \pard\intbl \qr {0}\cell
+\cellx3900
+\fs20 \pard\intbl \qr {  -2.0988}\cell
+\row}
+{\trowd\trgaph108\trleft-108
+\cellx1300
+\fs20 \pard\intbl \qr { .2}\cell
+\cellx2600
+\fs20 \pard\intbl \qr {  -0.3804}\cell
+\cellx3900
+\fs20 \pard\intbl \qr {  -5.7532}\cell
+\row}
+{\trowd\trgaph108\trleft-108
+\cellx1300
+\fs20 \pard\intbl \qr { .3}\cell
+\cellx2600
+\fs20 \pard\intbl \qr {  -0.8047}\cell
+\cellx3900
+\fs20 \pard\intbl \qr {  -9.6679}\cell
+\row}
+{\trowd\trgaph108\trleft-108
+\cellx1300
+\fs20 \pard\intbl \qr { .4}\cell
+\cellx2600
+\fs20 \pard\intbl \qr {  -1.2289}\cell
+\cellx3900
+\fs20 \pard\intbl \qr { -13.4199}\cell
+\row}
+{\trowd\trgaph108\trleft-108
+\cellx1300
+\fs20 \pard\intbl \qr { .5}\cell
+\cellx2600
+\fs20 \pard\intbl \qr {  -1.6531}\cell
+\cellx3900
+\fs20 \pard\intbl \qr { -17.0162}\cell
+\row}
+{\trowd\trgaph108\trleft-108
+\cellx1300
+\fs20 \pard\intbl \qr { .7}\cell
+\cellx2600
+\fs20 \pard\intbl \qr {  -2.5016}\cell
+\cellx3900
+\fs20 \pard\intbl \qr { -23.7667}\cell
+\row}
+{\trowd\trgaph108\trleft-108
+\cellx1300
+\fs20 \pard\intbl \qr { 1}\cell
+\cellx2600
+\fs20 \pard\intbl \qr {  -3.7743}\cell
+\cellx3900
+\fs20 \pard\intbl \qr {.}\cell
+\row}
+
+
+\writepositionforappend
+{\trowd\trgaph108\trleft-108
+\clbrdrt\brdrw15\brdrs\cellx3900 \cell
+\row}}}

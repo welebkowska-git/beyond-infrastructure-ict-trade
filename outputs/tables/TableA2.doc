@@ -1,0 +1,250 @@
+{\rtf1\ansi\deff0 {\fonttbl{\f0\fnil Garamond;}}
+{\info {\author .}{\company .}{\title .}}
+\deflang1033\plain\fs20
+{\footer\pard\qc\plain\f0\fs20\chpgn\par}
+{
+{\fs20\b\qc\line Summary statistics }{\par}
+{\trowd\trgaph108\trleft-108
+\clbrdrt\brdrw10\brdrs \clbrdrb\brdrw25\brdrs  \cellx3410
+\fs20\pard\intbl\qr { }\cell
+\clbrdrt\brdrw10\brdrs \clbrdrb\brdrw25\brdrs  \cellx4321
+\fs20\pard\intbl\qr {{ N}}\cell
+\clbrdrt\brdrw10\brdrs \clbrdrb\brdrw25\brdrs  \cellx5233
+\fs20\pard\intbl\qr {{ Mean}}\cell
+\clbrdrt\brdrw10\brdrs \clbrdrb\brdrw25\brdrs  \cellx6144
+\fs20\pard\intbl\qr {{ SD}}\cell
+\clbrdrt\brdrw10\brdrs \clbrdrb\brdrw25\brdrs  \cellx7055
+\fs20\pard\intbl\qr {{ Min}}\cell
+\clbrdrt\brdrw10\brdrs \clbrdrb\brdrw25\brdrs  \cellx7966
+\fs20\pard\intbl\qr {{ p25}}\cell
+\clbrdrt\brdrw10\brdrs \clbrdrb\brdrw25\brdrs  \cellx8878
+\fs20\pard\intbl\qr {{ Median}}\cell
+\clbrdrt\brdrw10\brdrs \clbrdrb\brdrw25\brdrs  \cellx9789
+\fs20\pard\intbl\qr {{ p75}}\cell
+\clbrdrt\brdrw10\brdrs \clbrdrb\brdrw25\brdrs  \cellx10700
+\fs20\pard\intbl\qr {{ Max}}\cell
+\row}
+{\trowd\trgaph108\trleft-108
+\cellx3410
+\fs20\pard\intbl\ql {{ ICT goods exports}}\cell
+\cellx4321
+\qr {{183624}}\cell
+\cellx5233
+\qr {{174538.47}}\cell
+\cellx6144
+\qr {{2869961.914}}\cell
+\cellx7055
+\qr {{0}}\cell
+\cellx7966
+\qr {{17.62}}\cell
+\cellx8878
+\qr {{338.395}}\cell
+\cellx9789
+\qr {{6340.12}}\cell
+\cellx10700
+\qr {{2.697e+08}}\cell
+\row}
+{\trowd\trgaph108\trleft-108
+\cellx3410
+\fs20\pard\intbl\ql {{ ICT services exports}}\cell
+\cellx4321
+\qr {{183624}}\cell
+\cellx5233
+\qr {{56869.11}}\cell
+\cellx6144
+\qr {{460943.470}}\cell
+\cellx7055
+\qr {{0}}\cell
+\cellx7966
+\qr {{93.505}}\cell
+\cellx8878
+\qr {{974.607}}\cell
+\cellx9789
+\qr {{8174.414}}\cell
+\cellx10700
+\qr {{29301424}}\cell
+\row}
+{\trowd\trgaph108\trleft-108
+\cellx3410
+\fs20\pard\intbl\ql {{ Digital readiness distance}}\cell
+\cellx4321
+\qr {{153002}}\cell
+\cellx5233
+\qr {{.309}}\cell
+\cellx6144
+\qr {{0.210}}\cell
+\cellx7055
+\qr {{0}}\cell
+\cellx7966
+\qr {{.13}}\cell
+\cellx8878
+\qr {{.28}}\cell
+\cellx9789
+\qr {{.47}}\cell
+\cellx10700
+\qr {{1}}\cell
+\row}
+{\trowd\trgaph108\trleft-108
+\cellx3410
+\fs20\pard\intbl\ql {{ Infrastructure distance}}\cell
+\cellx4321
+\qr {{142937}}\cell
+\cellx5233
+\qr {{.149}}\cell
+\cellx6144
+\qr {{0.110}}\cell
+\cellx7055
+\qr {{0}}\cell
+\cellx7966
+\qr {{.059}}\cell
+\cellx8878
+\qr {{.13}}\cell
+\cellx9789
+\qr {{.221}}\cell
+\cellx10700
+\qr {{.971}}\cell
+\row}
+{\trowd\trgaph108\trleft-108
+\cellx3410
+\fs20\pard\intbl\ql {{ Infrastructure distance squared}}\cell
+\cellx4321
+\qr {{142937}}\cell
+\cellx5233
+\qr {{.034}}\cell
+\cellx6144
+\qr {{0.049}}\cell
+\cellx7055
+\qr {{0}}\cell
+\cellx7966
+\qr {{.003}}\cell
+\cellx8878
+\qr {{.017}}\cell
+\cellx9789
+\qr {{.049}}\cell
+\cellx10700
+\qr {{.944}}\cell
+\row}
+{\trowd\trgaph108\trleft-108
+\cellx3410
+\fs20\pard\intbl\ql {{ Exporter GDP, log}}\cell
+\cellx4321
+\qr {{183289}}\cell
+\cellx5233
+\qr {{26.172}}\cell
+\cellx6144
+\qr {{1.838}}\cell
+\cellx7055
+\qr {{20.258}}\cell
+\cellx7966
+\qr {{24.752}}\cell
+\cellx8878
+\qr {{26.356}}\cell
+\cellx9789
+\qr {{27.404}}\cell
+\cellx10700
+\qr {{31.005}}\cell
+\row}
+{\trowd\trgaph108\trleft-108
+\cellx3410
+\fs20\pard\intbl\ql {{ Importer GDP, log}}\cell
+\cellx4321
+\qr {{182228}}\cell
+\cellx5233
+\qr {{25.351}}\cell
+\cellx6144
+\qr {{2.117}}\cell
+\cellx7055
+\qr {{19.052}}\cell
+\cellx7966
+\qr {{23.701}}\cell
+\cellx8878
+\qr {{25.238}}\cell
+\cellx9789
+\qr {{26.785}}\cell
+\cellx10700
+\qr {{31.005}}\cell
+\row}
+{\trowd\trgaph108\trleft-108
+\cellx3410
+\fs20\pard\intbl\ql {{ Exporter FTRI}}\cell
+\cellx4321
+\qr {{153053}}\cell
+\cellx5233
+\qr {{.694}}\cell
+\cellx6144
+\qr {{0.212}}\cell
+\cellx7055
+\qr {{.05}}\cell
+\cellx7966
+\qr {{.56}}\cell
+\cellx8878
+\qr {{.73}}\cell
+\cellx9789
+\qr {{.88}}\cell
+\cellx10700
+\qr {{1}}\cell
+\row}
+{\trowd\trgaph108\trleft-108
+\cellx3410
+\fs20\pard\intbl\ql {{ Importer FTRI}}\cell
+\cellx4321
+\qr {{153019}}\cell
+\cellx5233
+\qr {{.57}}\cell
+\cellx6144
+\qr {{0.251}}\cell
+\cellx7055
+\qr {{0}}\cell
+\cellx7966
+\qr {{.36}}\cell
+\cellx8878
+\qr {{.57}}\cell
+\cellx9789
+\qr {{.78}}\cell
+\cellx10700
+\qr {{1}}\cell
+\row}
+{\trowd\trgaph108\trleft-108
+\cellx3410
+\fs20\pard\intbl\ql {{ Exporter infrastructure index}}\cell
+\cellx4321
+\qr {{150306}}\cell
+\cellx5233
+\qr {{.237}}\cell
+\cellx6144
+\qr {{0.130}}\cell
+\cellx7055
+\qr {{0}}\cell
+\cellx7966
+\qr {{.137}}\cell
+\cellx8878
+\qr {{.243}}\cell
+\cellx9789
+\qr {{.321}}\cell
+\cellx10700
+\qr {{1}}\cell
+\row}
+{\trowd\trgaph108\trleft-108
+\clbrdrb\brdrw15\brdrs\cellx3410
+\fs20\pard\intbl\ql {{ Importer infrastructure index}}\cell
+\clbrdrb\brdrw15\brdrs\cellx4321
+\qr {{145518}}\cell
+\clbrdrb\brdrw15\brdrs\cellx5233
+\qr {{.188}}\cell
+\clbrdrb\brdrw15\brdrs\cellx6144
+\qr {{0.134}}\cell
+\clbrdrb\brdrw15\brdrs\cellx7055
+\qr {{0}}\cell
+\clbrdrb\brdrw15\brdrs\cellx7966
+\qr {{.071}}\cell
+\clbrdrb\brdrw15\brdrs\cellx8878
+\qr {{.176}}\cell
+\clbrdrb\brdrw15\brdrs\cellx9789
+\qr {{.283}}\cell
+\clbrdrb\brdrw15\brdrs\cellx10700
+\qr {{1}}\cell
+\row}
+
+
+\writepositionforappend
+}}
