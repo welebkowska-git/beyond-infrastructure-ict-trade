@@ -16,6 +16,8 @@ The data sources are described in the article and its appendix. Data files are e
 
 The tables and PCA diagnostics are saved in `outputs/tables/` and the figures in `outputs/figures/`. Stata displays the Wald tests for Table 5 in the Results window.
 
+The original empirical analysis was conducted in 2025, using data available at the time, covering the period up to 2024. Subsequent revisions of the source datasets may result in minor differences in replicated results.
+
 ## License
 
 The replication materials are distributed under the
